@@ -32,4 +32,4 @@ sample.extend(random.sample(rest, SIZE - len(sample)))
 random.shuffle(sample)
 
 with open(BASE / "data" / "sample_100.log", "w", encoding="utf-8") as f:
-    f.write("\n".join(sample))
+    f.write("\n".join(sample) + "\n")
