@@ -44,7 +44,7 @@ Dec 10 07:08:28 LabSZ sshd[24208]: reverse mapping checking getaddrinfo for ns.m
 Dec 10 07:48:00 LabSZ sshd[24321]: reverse mapping checking getaddrinfo for 191-210-223-172.user.vivozap.com.br [191.210.223.172] failed - POSSIBLE BREAK-IN ATTEMPT!
 ```
 
-**Severity:** `High`
+**Severity:** `high`
 
 ### no_identification
 
