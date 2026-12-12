@@ -16,7 +16,7 @@ Failed password for root from ...
 
 ### invalid_user
 
-**Definicja:** Podanie nieistniejacego uzytkownika.
+**Definicja:** Podanie nieistniejacego uzytkownika. Wyjatek od podzialu po zrodle: linia PAM `pam_unix(sshd:auth): check pass; user unknown` tez trafia tutaj, bo mowi o nieistniejacym koncie, a nie o zlym hasle.
 
 **Severity:** `low`
 
