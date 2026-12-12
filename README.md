@@ -38,7 +38,7 @@ Zamknięta lista 8 etykiet. Pełne definicje, poziomy `severity` i zasady wycią
 
 ## Dane
 
-- **Źródło:** [Loghub](https://github.com/logpai/loghub), plik `OpenSSH_2k.log` z 2000 liniami prawdziwych logów serwera SSH.
+- **Źródło:** [Loghub](https://github.com/logpai/loghub), plik `data/OpenSSH_2k.log` z 2000 liniami prawdziwych logów serwera SSH.
 - **Próbka:** 100 linii, losowanie warstwowe: co najmniej 5 linii na kategorię (`login_success` ma w całym logu tylko 2), reszta losowo, `random.seed(42)`. Zwykłe losowanie dawało 0 linii `no_identification` i `login_success`, więc tych kategorii nie dałoby się ocenić.
 - **Podział:** 20 linii `dev` do dopracowania promptu i 80 linii `test` do pomiaru. Na zbiorze testowym niczego się nie poprawia.
 
@@ -57,12 +57,14 @@ python3 make_labels.py      # tworzy pusty data/labels.csv (nie nadpisuje istnie
 
 | Plik | Rola |
 |---|---|
-| `OpenSSH_2k.log` | surowe logi z Loghub |
 | `klasyfikator.py` | baseline: zamknięta lista etykiet i reguły regex |
+| `schema.py` | schemat Pydantic `LogClassification` (format odpowiedzi LLM i baseline) |
 | `make_sample.py` | grupuje linie po kategorii i losuje próbkę warstwową |
 | `check_sample.py` | liczy rozkład kategorii w próbce |
 | `make_labels.py` | tworzy szkielet `labels.csv` z podziałem dev/test |
+| `check_labels.py` | waliduje etykiety: dozwolone wartości, `ip`/`username` obecne w linii |
 | `LABELING.md` | instrukcja etykietowania: definicje, severity, zasady dla `ip` i `username` |
+| `data/OpenSSH_2k.log` | surowe logi z Loghub |
 | `data/sample_100.log` | próbka 100 linii |
 | `data/labels.csv` | ręczne etykiety (ground truth) |
 

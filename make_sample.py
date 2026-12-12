@@ -6,7 +6,7 @@ import random
 
 BASE = Path(__file__).resolve().parent
 
-with open(BASE / "OpenSSH_2k.log", encoding="utf-8") as f:
+with open(BASE / "data" / "OpenSSH_2k.log", encoding="utf-8") as f:
     lines = [l.strip() for l in f if l.strip()]
 
 groups = defaultdict(list)

@@ -24,7 +24,7 @@ def classify(msg):
 
 
 if __name__ == "__main__":
-    with open(BASE / "OpenSSH_2k.log", encoding="utf-8") as f:
+    with open(BASE / "data" / "OpenSSH_2k.log", encoding="utf-8") as f:
         msgs = [l.split(": ", 1)[-1].strip() for l in f if l.strip()]
 
     counts = Counter(classify(m) for m in msgs)
