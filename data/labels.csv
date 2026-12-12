@@ -84,9 +84,9 @@ id,line,split,event_type,severity,ip,username,notes
 82,Dec 10 08:26:40 LabSZ sshd[24383]: Did not receive identification string from 5.188.10.180,test,no_identification,medium,5.188.10.180,,
 83,Dec 10 11:04:25 LabSZ sshd[25513]: Invalid user admin from 103.99.0.122,test,invalid_user,low,103.99.0.122,admin,
 84,Dec 10 09:11:28 LabSZ sshd[24443]: error: Received disconnect from 103.99.0.122: 14: No more user authentication methods available. [preauth],test,disconnect,info,103.99.0.122,,
-85,Dec 10 09:32:42 LabSZ sshd[24787]: Failed password for invalid user matlab from 52.80.34.196 port 36060 ssh2,test,,,,,
-86,Dec 10 08:24:45 LabSZ sshd[24363]: Failed password for invalid user 0 from 5.188.10.180 port 49811 ssh2,test,,,,,
-87,Dec 10 09:15:07 LabSZ sshd[24557]: reverse mapping checking getaddrinfo for customer-187-141-143-180-sta.uninet-ide.com.mx [187.141.143.180] failed - POSSIBLE BREAK-IN ATTEMPT!,test,,,,,
+85,Dec 10 09:32:42 LabSZ sshd[24787]: Failed password for invalid user matlab from 52.80.34.196 port 36060 ssh2,test,failed_password,low,52.80.34.196,matlab,
+86,Dec 10 08:24:45 LabSZ sshd[24363]: Failed password for invalid user 0 from 5.188.10.180 port 49811 ssh2,test,failed_password,low,5.188.10.180,0,nietypowy username
+87,Dec 10 09:15:07 LabSZ sshd[24557]: reverse mapping checking getaddrinfo for customer-187-141-143-180-sta.uninet-ide.com.mx [187.141.143.180] failed - POSSIBLE BREAK-IN ATTEMPT!,test,break_in_attempt,high,187.141.143.180,,
 88,Dec 10 07:34:33 LabSZ sshd[24301]: Did not receive identification string from 123.235.32.19,test,no_identification,medium,123.235.32.19,,
 89,Dec 10 08:25:27 LabSZ sshd[24371]: input_userauth_request: invalid user admin [preauth],test,invalid_user,low,,admin,
 90,Dec 10 09:18:05 LabSZ sshd[24626]: reverse mapping checking getaddrinfo for customer-187-141-143-180-sta.uninet-ide.com.mx [187.141.143.180] failed - POSSIBLE BREAK-IN ATTEMPT!,test,break_in_attempt,high,187.141.143.180,,
