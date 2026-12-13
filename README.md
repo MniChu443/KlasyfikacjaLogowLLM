@@ -1,5 +1,7 @@
 # Klasyfikacja logów SSH: LLM kontra regex
 
+[![pl](https://img.shields.io/badge/lang-pl-red.svg)](README.md) [![en](https://img.shields.io/badge/lang-en-blue.svg)](README.en.md)
+
 Czy model językowy klasyfikuje logi bezpieczeństwa lepiej niż proste reguły regex, i czy jest wart swojego kosztu? Projekt odpowiada na to pytanie na prawdziwych logach OpenSSH: ręcznie oznaczony zbiór 100 linii służy jako punkt odniesienia dla obu klasyfikatorów.
 
 > **Wynik w skrócie:** na 80 liniach testowych oba klasyfikatory trafiają kategorię zdarzenia w 100%. Regex wyciąga też `ip` i `username` bezbłędnie, LLM myli się w 6 polach z 160. LLM kosztuje około 0,34 $ za 1000 linii, regex nic. Na tych danych regex wygrywa, a LLM ma sens dopiero tam, gdzie formaty logów są nieznane lub zmienne.
@@ -129,17 +131,6 @@ python evaluate.py          # porównanie regex i LLM z etykietami, bez zapytań
 | `data/sample_100.log` | próbka 100 linii |
 | `data/labels.csv` | ręczne etykiety (ground truth) |
 | `data/pred_llm_test.csv` | predykcje LLM dla zbioru testowego, z liczbą tokenów |
-
-## Plan
-
-- [x] Dane: wybór zbioru i próbka warstwowa
-- [x] Instrukcja etykietowania
-- [x] Ręczne etykiety dla 100 linii
-- [x] Schemat odpowiedzi w Pydantic
-- [x] Baseline regex
-- [x] Klasyfikacja przez LLM (structured outputs, temperatura 0)
-- [x] Ewaluacja: precision i recall dla każdej kategorii, macierz pomyłek, koszt na 1000 linii
-- [x] Wnioski i ograniczenia
 
 ## Znane ograniczenie i dalszy rozwój
 
