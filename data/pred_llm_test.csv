@@ -1,0 +1,81 @@
+id,event_type,severity,ip,username,reasoning,tokens_in,tokens_out
+20,invalid_user,low,103.207.39.212,admin,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika admin.,467,79
+21,failed_password,low,104.192.3.34,FILTER,"Linia zawiera komunikat o nieudanym haśle dla użytkownika, co zgodnie z wyjątkami kwalifikuje się jako failed_password.",477,86
+22,disconnect,info,5.188.10.180,,Linia zawiera informację o zamknięciu połączenia przez klienta.,468,68
+23,no_identification,medium,103.207.39.165,,"Linia zawiera informację o braku otrzymania ciągu identyfikacyjnego od klienta, co kwalifikuje ją jako no_identification.",469,86
+24,invalid_user,low,,ubuntu,Linia logu zawiera informację o próbie logowania na nieistniejącego użytkownika.,462,66
+25,failed_password,low,103.99.0.122,ftpuser,"Linia zawiera informację o nieudanym haśle dla użytkownika, co klasyfikuje zdarzenie jako failed_password.",478,85
+26,auth_failure,medium,183.62.140.253,root,Linia zawiera komunikat o nieudanym uwierzytelnieniu zgłoszony przez moduł PAM.,498,83
+27,login_success,info,119.137.62.142,fztu,Linia zawiera informację o pomyślnym uwierzytelnieniu hasłem dla danego użytkownika.,479,86
+28,failed_password,low,183.62.140.253,root,Linia zawiera informację o nieudanym haśle dla użytkownika root.,477,75
+29,auth_failure,medium,183.62.140.253,root,Linia wskazuje na nieudane uwierzytelnienie zgłoszone przez moduł PAM.,498,81
+30,failed_password,low,183.62.140.253,root,Linia zawiera komunikat o nieudanym haśle dla istniejącego użytkownika root z adresu IP 183.62.140.253.,477,97
+31,disconnect,info,183.62.140.253,,Linia wskazuje na zamknięcie połączenia przez klienta z określonego adresu IP.,477,74
+32,invalid_user,low,,admin,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika admin.,462,65
+33,auth_failure,medium,103.99.0.122,,Linia zawiera komunikat o nieudanym uwierzytelnieniu przez moduł PAM.,492,76
+34,auth_failure,medium,183.62.140.253,root,Linia zawiera komunikat o nieudanym uwierzytelnieniu zgłoszony przez moduł PAM.,498,83
+35,disconnect,info,183.62.140.253,,"Linia zawiera informację o odebranym rozłączeniu od klienta, co kwalifikuje ją jako zdarzenie typu disconnect.",477,84
+36,auth_failure,medium,183.62.140.253,root,Linia zawiera komunikat o nieudanym uwierzytelnieniu przez moduł PAM.,498,79
+37,invalid_user,low,,unknown,"Linia zawiera komunikat o nieznanym użytkowniku podczas sprawdzania hasła przez PAM, co zgodnie z wyjątkami kwalifikuje się jako invalid_user.",462,80
+38,disconnect,info,183.62.140.253,,Linia zawiera informację o odebranym rozłączeniu od klienta.,477,72
+39,invalid_user,low,187.141.143.180,nagios,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika nagios.,469,82
+40,failed_password,low,187.141.143.180,abc,"Linia zawiera informację o nieudanym haśle dla nieistniejącego użytkownika, co zgodnie z wyjątkami klasyfikuje się jako failed_password.",480,94
+41,invalid_user,low,103.99.0.122,pi,Linia zawiera próbę logowania na nieistniejącego użytkownika z określonego adresu IP.,465,78
+42,break_in_attempt,high,187.141.143.180,,Wpis zawiera komunikat o potencjalnej próbie włamania (POSSIBLE BREAK-IN ATTEMPT) w związku z nieudanym sprawdzeniem odwrotnego DNS.,510,98
+43,invalid_user,low,,admin,Linia zawiera próbę uwierzytelnienia na nieistniejącego użytkownika admin.,462,66
+44,failed_password,low,183.62.140.253,root,Linia zawiera komunikat o nieudanym haśle dla istniejącego użytkownika.,477,77
+45,auth_failure,medium,112.95.230.3,root,Linia zawiera informację o nieudanym uwierzytelnieniu zgłoszonym przez moduł PAM.,496,81
+46,failed_password,low,183.62.140.253,root,Linia zawiera informację o nieudanym haśle dla użytkownika.,477,74
+47,auth_failure,medium,183.62.140.253,root,Linia zawiera komunikat o nieudanym uwierzytelnieniu przez moduł PAM.,498,79
+48,failed_password,low,112.95.230.3,root,Linia zawiera komunikat o nieudanym haśle dla użytkownika root.,475,73
+49,disconnect,info,183.62.140.253,,Linia zawiera komunikat o zakończeniu połączenia od klienta.,477,70
+50,failed_password,low,183.62.140.253,root,Linia zawiera komunikat o nieudanym haśle dla istniejącego użytkownika z określonego adresu IP.,477,82
+51,invalid_user,low,,unknown,"Linia zawiera komunikat o sprawdzeniu hasła dla nieznanego użytkownika, co zgodnie z wyjątkami kwalifikuje się jako invalid_user.",462,76
+52,invalid_user,low,104.192.3.34,FILTER,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika z adresu IP.,465,79
+53,invalid_user,low,,unknown,"Linia zawiera informację o błędnym haśle dla nieznanego użytkownika, co zgodnie z wyjątkami klasyfikuje się jako invalid_user.",462,77
+54,disconnect,info,183.62.140.253,,Linia zawiera informację o odebranym rozłączeniu z serwera SSH.,477,74
+55,auth_failure,medium,103.99.0.122,sshd,Linia zawiera komunikat o nieudanym uwierzytelnieniu przez moduł PAM.,497,78
+56,disconnect,info,183.62.140.253,,Linia zawiera komunikat o odebranym rozłączeniu sesji.,477,71
+57,invalid_user,low,,admin,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika admin.,462,65
+58,failed_password,low,183.62.140.253,root,Linia zawiera informację o błędnym hasle podanym podczas próby logowania.,477,78
+59,auth_failure,medium,187.141.143.180,git,Linia zawiera komunikat o błędzie uwierzytelnienia zgłoszony przez moduł PAM.,499,83
+60,break_in_attempt,high,187.141.143.180,,Linia logu zawiera ostrzeżenie POSSIBLE BREAK-IN ATTEMPT wskazujące na problem z mapowaniem wstecznym adresu IP.,510,89
+61,auth_failure,medium,183.62.140.253,root,"Linia zawiera komunikat pam_unix o błędzie uwierzytelniania, co klasyfikuje zdarzenie jako auth_failure.",498,89
+62,invalid_user,low,,anonymous,Linia logu wskazuje na próbę logowania na nieistniejącego użytkownika za pomocą input_userauth_request.,462,73
+63,invalid_user,low,,unknown,"Linia zawiera komunikat o nieznanym użytkowniku podczas sprawdzania hasła przez PAM, co zgodnie z wyjątkami należy klasyfikować jako invalid_user.",462,80
+64,break_in_attempt,high,187.141.143.180,,Linia zawiera ostrzeżenie o możliwej próbie włamania z powodu niepowodzenia odwrotnego odwzorowania DNS.,510,89
+65,failed_password,low,183.62.140.253,root,Linia zawiera komunikat o nieudanym haśle dla istniejącego użytkownika root z adresu IP.,477,81
+66,disconnect,info,183.62.140.253,,Linia zawiera informację o otrzymanym rozłączeniu sesji SSH z określonego adresu IP.,477,76
+67,invalid_user,low,,oracle,Linia zawiera komunikat o próbie logowania na nieistniejącego użytkownika.,462,64
+68,invalid_user,low,,ubnt,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika ubnt.,463,67
+69,disconnect,info,52.80.34.196,,Linia zawiera informację o odebranym rozłączeniu połączenia od klienta.,475,72
+70,break_in_attempt,high,191.210.223.172,,"Linia logu wskazuje na nieudane sprawdzenie odwrotnego mapowania DNS, co odpowiada próbie włamania (POSSIBLE BREAK-IN ATTEMPT).",507,98
+71,no_identification,medium,195.154.37.122,,Klient połączył się i rozłączył bez wysłania nagłówka SSH.,469,77
+72,login_success,info,,fztu,Linia wskazuje na poprawne otwarcie sesji dla istniejącego użytkownika.,470,65
+73,failed_password,low,103.99.0.122,test,"Linia zawiera informację o błędnym hasle dla nieistniejacego użytkownika, co zgodnie z wyjątkami kwalifikuje się jako failed_password.",477,91
+74,auth_failure,medium,187.141.143.180,root,Linia zawiera komunikat o nieudanym uwierzytelnieniu przez moduł PAM.,499,80
+75,failed_password,low,112.95.230.3,root,Linia zawiera informację o nieudanym hasła dla użytkownika root z podanego adresu IP.,475,78
+76,break_in_attempt,high,customer-187-141-143-180-sta.uninet-ide.com.mx,,Linia zawiera ostrzeżenie POSSIBLE BREAK-IN ATTEMPT wskazujące na niepowodzenie weryfikacji reverse mapping dla IP.,510,103
+77,failed_password,low,183.62.140.253,root,Linia zawiera informację o błędnym hasle dla użytkownika i pochodzi z adresu 183.62.140.253.,477,94
+78,failed_password,low,183.62.140.253,root,"Linia zawiera frazę Failed password for, co wskazuje na nieudane logowanie.",477,78
+79,invalid_user,low,187.141.143.180,www,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika z określonego adresu IP.,468,84
+80,failed_password,low,185.190.58.151,admin,"Linia zawiera komunikat o nieudanym haśle dla użytkownika, co zgodnie z wyjątkami klasyfikuje ją jako failed_password.",479,88
+81,invalid_user,low,,sandeep,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika zgłoszoną przez input_userauth_request.,463,76
+82,no_identification,medium,5.188.10.180,,"Linia zawiera komunikat o braku otrzymania ciągu identyfikacyjnego od klienta, co kwalifikuje ją jako no_identification.",467,84
+83,invalid_user,low,103.99.0.122,admin,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika z określonego adresu IP.,465,81
+84,disconnect,info,103.99.0.122,,Linia zawiera informację o otrzymanym rozłączeniu od klienta.,482,69
+85,failed_password,low,52.80.34.196,matlab,"Linia zawiera komunikat o nieudanym haśle dla użytkownika, co klasyfikuje zdarzenie jako failed_password zgodnie z wyjątkiem.",477,90
+86,failed_password,low,5.188.10.180,0,"Linia zawiera informację o nieudanym haśle dla użytkownika, co zgodnie z wyjątkami kwalifikuje się jako failed_password.",478,86
+87,break_in_attempt,high,187.141.143.180,,Linia zawiera komunikat o potencjalnej próbie włamania z powodu nieudanej weryfikacji reverse mapping DNS.,510,88
+88,no_identification,medium,123.235.32.19,,Klient połączył się i rozłączył bez wysłania nagłówka SSH.,468,76
+89,invalid_user,low,,admin,Linia zawiera informację o próbie logowania na nieistniejącego użytkownika admin.,462,65
+90,break_in_attempt,high,187.141.143.180,,Linia logu zawiera komunikat POSSIBLE BREAK-IN ATTEMPT wskazujący na niepowodzenie odwrotnego mapowania DNS.,510,89
+91,failed_password,low,183.62.140.253,root,Linia zawiera komunikat o błędnym haśle dla określonego użytkownika.,477,76
+92,no_identification,medium,188.132.244.89,,"Klient rozłączył się bez wysłania identyfikacji SSH, co kwalifikuje zdarzenie jako no_identification.",469,84
+93,invalid_user,low,,unknown,"Linia zawiera komunikat o sprawdzeniu hasła dla nieznanego użytkownika, co zgodnie z wyjątkami kwalifikuje się jako invalid_user.",462,76
+94,failed_password,low,187.141.143.180,root,Linia zawiera informację o błędnym hasle dla istniejącego uzytkownika.,478,80
+95,disconnect,info,183.62.140.253,,Linia zawiera informację o odebranym rozłączeniu od klienta.,477,72
+96,failed_password,low,185.190.58.151,admin,"Linia zawiera komunikat o błędzie hasła dla nieistniejącego użytkownika, co zgodnie z wyjątkiem klasyfikuje się jako failed_password.",479,93
+97,disconnect,info,183.62.140.253,,"Linia zawiera informację o otrzymaniu rozłączenia od klienta, co kwalifikuje ją jako zdarzenie typu disconnect o niskim stopniu zagrożenia.",477,90
+98,failed_password,low,183.62.140.253,root,Linia zawiera informację o błędnym hasłe dla podanego użytkownika z konkretnego adresu IP.,477,81
+99,disconnect,info,183.62.140.253,,Linia zawiera informację o odebranym rozłączeniu od klienta.,477,72
